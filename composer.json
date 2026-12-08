@@ -1,0 +1,29 @@
+{
+    "name": "ciplnew/bugtracking-php",
+    "type": "library",
+    "description": "Report plain PHP errors and exceptions to the BugTrack Go API",
+    "keywords": ["bug", "bugtrack", "bugtracking", "php", "error-tracking", "appradar"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "murali",
+            "email": "murali.rengaraj@colanonline.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ciplnew\\BugTrackingPhp\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
